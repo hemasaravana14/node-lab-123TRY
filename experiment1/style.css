@@ -1,0 +1,14 @@
+<!--
+Roll number: 123TRY
+Lab: Node JS
+Experiment: 1
+Saved on: 1 Jan 2027, 10:34 am
+-->
+
+body { margin: 0; font-family: Arial; background: #f5f7fb; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; padding: 15px; background: navy; }
+nav a { color: white; }
+form { display: flex; flex-direction: column; gap: 10px; max-width: 300px; margin: 30px auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.card { margin: 15px; padding: 15px; background: white; border: 1px solid #ccc; }
+input, button { padding: 10px; }
