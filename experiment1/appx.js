@@ -5,7 +5,7 @@ Experiment: 1
 Saved on: 1 Jan 2027, 10:25 am
 -->
 
-unction register() {
+function register() {
   localStorage.setItem('email', document.getElementById('email').value);
   localStorage.setItem('password', document.getElementById('password').value);
   alert('Registration successful');
